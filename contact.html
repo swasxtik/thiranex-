@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Swastik Sood</title>
+  <meta name="description" content="Contact Swastik Sood for collaboration opportunities.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to Main Content</a>
+
+<header>
+  <h1><span>Swastik</span> Sood</h1>
+  <nav aria-label="Primary Navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="theme-toggle" aria-label="Toggle dark/light mode">🌙 Dark Mode</button>
+</header>
+
+<main id="main-content">
+  <section class="page-hero" aria-labelledby="contact-heading">
+    <h2 id="contact-heading">Get In <span class="accent">Touch</span></h2>
+    <p>Have a project in mind or just want to say hello? I'd love to hear from you.</p>
+  </section>
+
+  <section aria-label="Contact form section">
+    <form class="contact-form" action="#" method="post" aria-label="Contact Form" novalidate>
+      <fieldset>
+        <legend>Send a Message</legend>
+
+        <div class="form-group">
+          <label for="name">Full Name <span class="req" aria-hidden="true">*</span></label>
+          <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your full name">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="6" required placeholder="What would you like to discuss?"></textarea>
+        </div>
+
+        <button type="submit" class="btn">
+          Send Message
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </fieldset>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 <span>Swastik Sood</span>. All rights reserved.</p>
+</footer>
+
+<script src="js/theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swastik Sood | Web Developer Portfolio</title>
+  <meta name="description" content="Personal portfolio of Swastik Sood, Web Developer specialising in accessible and modern web applications.">
+  <meta name="keywords" content="portfolio, web developer, HTML5, CSS, JavaScript, accessibility">
+  <meta name="author" content="Swastik Sood">
+  <meta property="og:title" content="Swastik Sood Portfolio">
+  <meta property="og:description" content="Accessible and modern web development portfolio">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to Main Content</a>
+
+<header role="banner">
+  <h1><span>Swastik</span> Sood</h1>
+  <nav aria-label="Primary Navigation" role="navigation">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="theme-toggle" aria-label="Toggle dark/light mode">🌙 Dark Mode</button>
+</header>
+
+<main id="main-content">
+  <section class="page-hero" aria-labelledby="hero-heading">
+    <h2 id="hero-heading">Building for the<br><span class="accent">modern web.</span></h2>
+    <p>Accessible, responsive, and user-focused web experiences — crafted with care from Himachal Pradesh.</p>
+  </section>
+
+  <section aria-labelledby="featured-projects">
+    <h2 id="featured-projects">Featured Projects</h2>
+    <div class="card-grid">
+      <article class="card">
+        <h3>E-Commerce Platform</h3>
+        <p>Accessible online store built with semantic HTML5, ARIA patterns, and keyboard-friendly navigation.</p>
+        <span class="card-tag">HTML · CSS · JS</span>
+      </article>
+      <article class="card">
+        <h3>Analytics Dashboard</h3>
+        <p>Responsive data dashboard with accessibility-first design and WCAG 2.1 AA compliance.</p>
+        <span class="card-tag">React · CSS Grid</span>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer role="contentinfo">
+  <p>&copy; 2026 <span>Swastik Sood</span>. All rights reserved.</p>
+</footer>
+
+<script src="js/theme.js"></script>
+</body>
+</html>

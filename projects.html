@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Swastik Sood</title>
+  <meta name="description" content="Portfolio projects showcasing modern web development by Swastik Sood.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to Main Content</a>
+
+<header>
+  <h1><span>Swastik</span> Sood</h1>
+  <nav aria-label="Primary Navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" aria-current="page">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <button id="theme-toggle" aria-label="Toggle dark/light mode">🌙 Dark Mode</button>
+</header>
+
+<main id="main-content">
+  <section class="page-hero" aria-labelledby="projects-heading">
+    <h2 id="projects-heading">My <span class="accent">Work</span></h2>
+    <p>A selection of projects I've built — focused on clean code, accessibility, and real utility.</p>
+  </section>
+
+  <section aria-label="Project list">
+    <div class="card-grid">
+      <article class="card">
+        <h3>Portfolio Website</h3>
+        <p>This portfolio — responsive, accessible, and built from scratch with semantic HTML and modern CSS.</p>
+        <span class="card-tag">HTML · CSS</span>
+      </article>
+      <article class="card">
+        <h3>Task Manager App</h3>
+        <p>A productivity application with full WCAG 2.1 AA compliance, keyboard navigation, and local storage persistence.</p>
+        <span class="card-tag">JS · Accessibility</span>
+      </article>
+      <article class="card">
+        <h3>HimDrive</h3>
+        <p>A mobile-style ride-booking web app themed around Himachal Pradesh hill travel, with UPI payment integration.</p>
+        <span class="card-tag">HTML · CSS · JS</span>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 <span>Swastik Sood</span>. All rights reserved.</p>
+</footer>
+
+<script src="js/theme.js"></script>
+</body>
+</html>
